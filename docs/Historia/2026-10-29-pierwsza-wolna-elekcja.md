@@ -16,4 +16,6 @@ Elekcja:
 
 - Viritim (Powszechna)
 - Pod Warszawą
-- Uchwalono konfederację Warszawską
+- Uchwalono konfederację warszawską
+- Metodą elektorską (głosują województwa, nie ludzie)
+- Województwa musiały być jednomyślne
